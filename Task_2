@@ -1,0 +1,20 @@
+num=input("num=")
+ls=[]
+ls_2=[]
+if len(num)%2==0:
+    k=len(num)//2
+    n=num[0:k]
+    n_2=num[k:len(num)+1]
+else:
+    print("Nəsə səhv baş verdi")
+for i in n:
+    ls.append(int(i))
+for i in n_2:
+    ls_2.append(int(i))
+if sum(ls)==sum(ls_2):
+    print("yes")
+    print("reqemlerinin cemi","=",sum(ls))
+else:
+    print("no")
+    print("1-ci ededin reqemlerinin cemi","=",sum(ls))
+    print("2-ci ededin reqemlerinin cemi","=",sum(ls_2))
